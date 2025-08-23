@@ -44,7 +44,7 @@ export default async function ProductsPage() {
               <p className="text-gray-700 mt-2 line-clamp-2 text-sm">
                 {product.description}
               </p>
-              <p className="mt-2 font-bold text-blue-600 text-lg">
+              <p className="mt-2 font-semibold  text-blue-600 text-lg">
                 ${product.price}
               </p>
             </div>
